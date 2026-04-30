@@ -1,0 +1,12 @@
+name: SyncChat
+version: '1.0'
+main: org.Pursar.syncChat.SyncChat
+api-version: '1.21'
+authors: [ Pursar ]
+commands:
+  screload:
+    description: SyncChat 플러그인 명령어
+    permission: syncchat.admin
+permissions:
+  syncchat.admin:
+    default: op

@@ -1,0 +1,5 @@
+#
+# %player% = player's nickname
+# %message% = input chat message
+#
+format: "&f%player% &7: &e%message%"

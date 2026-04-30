@@ -1,0 +1,8 @@
+#
+# %player% = player's nickname
+# %message% = input chat message
+# %prefix% = player's prefix
+#
+format:
+  default: "&f%player% &7: &e%message%"
+  prefix: "&8[ &f%prefix% &8] &f%player% &7: &e%message%"
